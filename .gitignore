@@ -1,0 +1,12 @@
+# Ignore R session files
+**/.Rbuildignore
+**/.Rhistory
+LungATACViz/.Rproj.user/
+
+# Ignore heavy data directory
+LungATACViz/inst/
+
+# Ignore OS files
+.DS_Store
+**/.DS_Store
+

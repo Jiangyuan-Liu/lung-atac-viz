@@ -1,0 +1,21 @@
+Package: LungATACViz
+Title: Lung ATAC-Seq Visualization
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "Jiangyuan",
+           family = "Liu",
+           role = c("aut", "cre"),
+           email = "rejpl@channing.harvard.edu")
+Description: LungATACViz is able to automatically launch a Shiny app to interactively visualize ATAC-Seq data and other omics data based on Gviz Bioconductor package.
+Depends: R (>= 3.6.1)
+License: What license it uses
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.1.1
+Imports:
+    shiny,
+    shinydashboard,
+    shinyWidgets,
+    data.table,
+    DT,
+    Gviz
